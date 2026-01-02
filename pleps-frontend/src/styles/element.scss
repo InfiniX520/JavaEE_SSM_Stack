@@ -1,0 +1,270 @@
+// ========================================
+// Element Plus 主题覆盖
+// ========================================
+
+@import './variables.scss';
+
+// 主色调
+:root {
+  --el-color-primary: var(--indigo);
+  --el-color-success: var(--jade-green);
+  --el-color-warning: var(--gold);
+  --el-color-danger: var(--cinnabar);
+  --el-color-info: var(--ink-light);
+  
+  // 背景色
+  --el-bg-color: var(--paper-white);
+  --el-bg-color-page: var(--paper-white);
+  --el-bg-color-overlay: var(--paper-cream);
+  
+  // 文字色
+  --el-text-color-primary: var(--ink-black);
+  --el-text-color-regular: var(--ink-gray);
+  --el-text-color-secondary: var(--ink-light);
+  
+  // 边框
+  --el-border-color: var(--border-color);
+  --el-border-color-light: var(--border-color);
+  
+  // 圆角
+  --el-border-radius-base: #{$border-radius-small};
+  --el-border-radius-small: #{$border-radius-small};
+  
+  // 字体
+  --el-font-family: #{$font-body};
+}
+
+// 按钮
+.el-button--primary {
+  background-color: var(--indigo);
+  border-color: var(--indigo);
+  
+  &:hover, &:focus {
+    opacity: 0.85;
+  }
+}
+
+// 卡片
+.el-card {
+  background: var(--paper-cream);
+  border-color: var(--border-color);
+  border-radius: $border-radius;
+  box-shadow: 0 2px 8px var(--shadow-color);
+}
+
+// 输入框
+.el-input__wrapper {
+  background-color: var(--paper-cream);
+  box-shadow: 0 0 0 1px var(--border-color) inset;
+  
+  &:hover {
+    box-shadow: 0 0 0 1px var(--ink-light) inset;
+  }
+  
+  &.is-focus {
+    box-shadow: 0 0 0 1px var(--indigo) inset;
+  }
+}
+
+// 菜单
+.el-menu {
+  background-color: var(--paper-cream);
+  border-right-color: var(--border-color);
+  
+  .el-menu-item {
+    color: var(--ink-gray);
+    
+    &:hover {
+      background-color: var(--paper-warm);
+    }
+    
+    &.is-active {
+      color: var(--indigo);
+      background-color: var(--paper-warm);
+    }
+  }
+  
+  .el-sub-menu__title {
+    color: var(--ink-gray);
+    
+    &:hover {
+      background-color: var(--paper-warm);
+    }
+  }
+}
+
+// 表格
+.el-table {
+  --el-table-bg-color: var(--paper-cream);
+  --el-table-header-bg-color: var(--paper-warm);
+  --el-table-tr-bg-color: var(--paper-cream);
+  --el-table-row-hover-bg-color: var(--paper-warm);
+  --el-table-border-color: var(--border-color);
+  --el-table-text-color: var(--ink-gray);
+  --el-table-header-text-color: var(--ink-black);
+}
+
+// 对话框
+.el-dialog {
+  background-color: var(--paper-cream);
+  
+  .el-dialog__header {
+    border-bottom: 1px solid var(--border-color);
+  }
+  
+  .el-dialog__title {
+    color: var(--ink-black);
+  }
+  
+  .el-dialog__body {
+    color: var(--ink-gray);
+  }
+}
+
+// 下拉菜单
+.el-dropdown-menu {
+  background-color: var(--paper-cream);
+  border-color: var(--border-color);
+  
+  .el-dropdown-menu__item {
+    color: var(--ink-gray);
+    
+    &:hover {
+      background-color: var(--paper-warm);
+      color: var(--indigo);
+    }
+  }
+}
+
+// 选择器
+.el-select-dropdown {
+  background-color: var(--paper-cream);
+  border-color: var(--border-color);
+  
+  .el-select-dropdown__item {
+    color: var(--ink-gray);
+    
+    &:hover {
+      background-color: var(--paper-warm);
+    }
+    
+    &.selected {
+      color: var(--indigo);
+    }
+  }
+}
+
+// 日期选择器
+.el-date-picker {
+  background-color: var(--paper-cream);
+  border-color: var(--border-color);
+}
+
+// 分页
+.el-pagination {
+  .el-pager li {
+    background-color: var(--paper-cream);
+    color: var(--ink-gray);
+    
+    &:hover {
+      color: var(--indigo);
+    }
+    
+    &.is-active {
+      background-color: var(--indigo);
+      color: #fff;
+    }
+  }
+}
+
+// 标签
+.el-tag {
+  background-color: var(--paper-warm);
+  border-color: var(--border-color);
+  color: var(--ink-gray);
+}
+
+// 开关
+.el-switch {
+  --el-switch-off-color: var(--border-color);
+}
+
+// 表单
+.el-form-item__label {
+  color: var(--ink-gray);
+}
+
+// 暗黑模式特殊覆盖
+[data-theme="dark"] {
+  // 输入框暗黑模式
+  .el-input__wrapper {
+    background-color: var(--paper-warm);
+  }
+  
+  .el-input__inner {
+    color: var(--ink-gray);
+    
+    &::placeholder {
+      color: var(--ink-light);
+    }
+  }
+  
+  // 文本域
+  .el-textarea__inner {
+    background-color: var(--paper-warm);
+    color: var(--ink-gray);
+    border-color: var(--border-color);
+    
+    &::placeholder {
+      color: var(--ink-light);
+    }
+  }
+  
+  // 选择器
+  .el-select .el-input__wrapper {
+    background-color: var(--paper-warm);
+  }
+  
+  // 日期选择器
+  .el-date-editor .el-input__wrapper {
+    background-color: var(--paper-warm);
+  }
+  
+  // 弹出层
+  .el-popper {
+    background-color: var(--paper-cream);
+    border-color: var(--border-color);
+  }
+  
+  // 消息提示
+  .el-message {
+    background-color: var(--paper-cream);
+    border-color: var(--border-color);
+  }
+  
+  // 通知
+  .el-notification {
+    background-color: var(--paper-cream);
+    border-color: var(--border-color);
+  }
+  
+  // 抽屉
+  .el-drawer {
+    background-color: var(--paper-cream);
+  }
+  
+  // 复选框
+  .el-checkbox__label {
+    color: var(--ink-gray);
+  }
+  
+  // 单选框
+  .el-radio__label {
+    color: var(--ink-gray);
+  }
+  
+  // 空状态
+  .el-empty__description {
+    color: var(--ink-light);
+  }
+}

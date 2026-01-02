@@ -1,0 +1,44 @@
+# ============================================
+# 学思录 (PLEPS) - 应用配置
+# ============================================
+
+server:
+  port: 8081
+
+spring:
+  application:
+    name: pleps-backend
+
+  # 数据库配置
+  datasource:
+    url: jdbc:mysql://localhost:3306/pleps?useSSL=false&serverTimezone=Asia/Shanghai&allowPublicKeyRetrieval=true
+    username: root
+    password: 123456
+    driver-class-name: com.mysql.cj.jdbc.Driver
+
+  # JPA配置
+  jpa:
+    hibernate:
+      ddl-auto: validate
+    show-sql: true
+    properties:
+      hibernate:
+        format_sql: true
+        dialect: org.hibernate.dialect.MySQLDialect
+
+  # JSON配置
+  jackson:
+    date-format: yyyy-MM-dd HH:mm:ss
+    time-zone: Asia/Shanghai
+    default-property-inclusion: non_null
+
+# JWT配置
+jwt:
+  secret: pleps-secret-key-2024-this-is-a-very-long-secret-key-for-jwt-signing
+  expiration: 86400000  # 24小时(毫秒)
+
+# 日志配置
+logging:
+  level:
+    com.pleps: debug
+    org.springframework.security: info

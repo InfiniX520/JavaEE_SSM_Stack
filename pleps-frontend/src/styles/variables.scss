@@ -1,0 +1,69 @@
+// ========================================
+// 学思录 - 新中式主题变量
+// ========================================
+
+// 墨色系 - 文字
+$ink-black: #2c2c2c;        // 浓墨 - 标题
+$ink-gray: #5a5a5a;         // 淡墨 - 正文
+$ink-light: #8c8c8c;        // 残墨 - 次要文字
+
+// 宣纸色系 - 背景
+$paper-white: #faf8f5;      // 宣纸白 - 主背景
+$paper-cream: #f5f2eb;      // 米色 - 卡片背景
+$paper-warm: #ebe6db;       // 暖白 - 悬浮背景
+
+// 点缀色
+$cinnabar: #c45c4a;         // 朱砂红 - 重要/警告
+$jade-green: #5d9c7c;       // 青玉绿 - 成功/完成
+$indigo: #4a6fa5;           // 靛蓝 - 链接/主操作
+$gold: #c9a86c;             // 琥珀金 - 高亮/星标
+
+// 功能色
+$border-color: #e8e4dc;
+$shadow-color: rgba(0, 0, 0, 0.08);
+
+// 字体
+$font-title: "Source Han Serif SC", "Noto Serif SC", serif;
+$font-body: "PingFang SC", "Microsoft YaHei", sans-serif;
+
+// 字号
+$font-size-title: 24px;
+$font-size-subtitle: 18px;
+$font-size-body: 14px;
+$font-size-small: 12px;
+
+// 圆角
+$border-radius: 8px;
+$border-radius-small: 4px;
+
+// 导出为CSS变量
+:root {
+  --ink-black: #{$ink-black};
+  --ink-gray: #{$ink-gray};
+  --ink-light: #{$ink-light};
+  --paper-white: #{$paper-white};
+  --paper-cream: #{$paper-cream};
+  --paper-warm: #{$paper-warm};
+  --cinnabar: #{$cinnabar};
+  --jade-green: #{$jade-green};
+  --indigo: #{$indigo};
+  --gold: #{$gold};
+  --border-color: #{$border-color};
+  --shadow-color: #{$shadow-color};
+}
+
+// 暗黑模式 - 用户指定背景色 rgba(31, 32, 31, 0.94)
+[data-theme="dark"] {
+  --ink-black: #e8e4dc;
+  --ink-gray: #b8b4ac;
+  --ink-light: #9c9c9c;
+  --paper-white: rgba(31, 32, 31, 0.94);
+  --paper-cream: rgba(36, 37, 36, 0.94);
+  --paper-warm: rgba(46, 47, 46, 0.94);
+  --cinnabar: #e07a6a;
+  --jade-green: #7dbc9c;
+  --indigo: #6a8fc5;
+  --gold: #d9b87c;
+  --border-color: #3a3a3a;
+  --shadow-color: rgba(0, 0, 0, 0.3);
+}
